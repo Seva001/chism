@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Action to Sales Stop Guessing. Start Selling.</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1929479954420378');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1929479954420378&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<style>
+  :root {
+    --ink: #1A1410;
+    --paper: #FBF6EE;
+    --flame: #D6481F;
+    --flame-dark: #B33A16;
+    --gold: #C99A3D;
+    --line: #E4D9C4;
+    --green: #2F5D45;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .display {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 700;
+  }
+
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* ---- TOP STRIP ---- */
+  .topbar {
+    background: var(--ink);
+    color: var(--paper);
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    padding: 10px 16px;
+  }
+  .topbar strong { color: var(--gold); }
+
+  /* ---- HERO ---- */
+  .hero {
+    padding: 48px 0 32px;
+    text-align: center;
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--flame);
+    border: 1px solid var(--flame);
+    border-radius: 999px;
+    padding: 5px 14px;
+    margin-bottom: 22px;
+  }
+  h1.display {
+    font-size: 38px;
+    line-height: 1.18;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+  h1.display em {
+    font-style: normal;
+    color: var(--flame);
+  }
+  .sub {
+    font-size: 17px;
+    color: #4A3F33;
+    max-width: 480px;
+    margin: 0 auto 28px;
+  }
+
+  .cta-btn {
+    display: block;
+    width: 100%;
+    background: var(--flame);
+    color: var(--paper);
+    text-align: center;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 17px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: 0 4px 0 var(--flame-dark);
+    transition: transform 0.08s ease;
+  }
+  .cta-btn:active { transform: translateY(3px); box-shadow: none; }
+  .cta-sub {
+    text-align: center;
+    font-size: 13px;
+    color: #8A7B65;
+    margin-top: 10px;
+  }
+
+  /* ---- AGITATE ---- */
+  .agitate {
+    padding: 40px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .agitate p {
+    font-size: 17px;
+    margin-bottom: 16px;
+    color: #2B2319;
+  }
+  .agitate .punch {
+    font-family: Georgia, serif;
+    font-weight: 700;
+    font-size: 21px;
+    color: var(--ink);
+    border-left: 4px solid var(--flame);
+    padding-left: 16px;
+    margin: 24px 0;
+  }
+
+  /* ---- TESTIMONIAL IMAGE BLOCK ---- */
+.proof {
+  padding: 36px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.proof-label {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green);
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.proof-shot {
+  border-radius: 8px;
+}
+
+.proof-shot img,
+.proof-shot video {
+  width: 50%;
+  display: block;
+  border-radius: 8px;
+}
+
+  /* ---- OFFER STACK ---- */
+  .offer {
+    padding: 40px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .offer h2.display {
+    font-size: 27px;
+    text-align: center;
+    margin-bottom: 6px;
+  }
+  .offer .sub-h2 {
+    text-align: center;
+    font-size: 15px;
+    color: #6B5D49;
+    margin-bottom: 28px;
+  }
+
+  .stack-item {
+    display: flex;
+    gap: 14px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .stack-item:last-child { border-bottom: none; }
+  .stack-num {
+    font-family: Georgia, serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--flame);
+    flex-shrink: 0;
+    width: 26px;
+  }
+  .stack-text strong {
+    display: block;
+    font-size: 16px;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .stack-text span {
+    font-size: 14px;
+    color: #6B5D49;
+  }
+
+  /* ---- PRICE BLOCK ---- */
+  .price-block {
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 14px;
+    padding: 32px 24px;
+    text-align: center;
+    margin: 32px 0 8px;
+  }
+  .price-was {
+    font-size: 15px;
+    color: #B8A98C;
+    text-decoration: line-through;
+  }
+  .price-now {
+    font-family: Georgia, serif;
+    font-weight: 700;
+    font-size: 44px;
+    color: var(--gold);
+    margin: 6px 0 4px;
+  }
+  .price-note {
+    font-size: 13px;
+    color: #C9BC9F;
+    margin-bottom: 22px;
+  }
+  .price-block .cta-btn {
+    box-shadow: 0 4px 0 #8a3010;
+  }
+  .guarantee {
+    font-size: 13px;
+    color: #9C8E72;
+    margin-top: 14px;
+  }
+
+  /* ---- FAQ ---- */
+  .faq { padding: 40px 0; }
+  .faq h2.display {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .faq-item {
+    border-bottom: 1px solid var(--line);
+    padding: 16px 0;
+  }
+  .faq-item strong {
+    display: block;
+    font-size: 15.5px;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .faq-item p {
+    font-size: 14.5px;
+    color: #6B5D49;
+  }
+
+  /* ---- FINAL CTA ---- */
+  .final {
+    padding: 44px 0 56px;
+    text-align: center;
+  }
+  .final h2.display {
+    font-size: 26px;
+    margin-bottom: 12px;
+  }
+  .final p {
+    font-size: 15.5px;
+    color: #4A3F33;
+    margin-bottom: 26px;
+    max-width: 440px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  @media (max-width: 420px) {
+    h1.display { font-size: 31px; }
+    .proof-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar"><strong>THIS IS THE SECRET YOUR COMPETITORS ARE USING TO GET CONSISTENT SALES</strong></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">For Nigerian business owners</span>
+      <h1 class="display">Your product is good. <em>That's never been the problem.</em></h1>
+      <p class="sub">You post. You drop prices. You wait. Still no orders. Here's the system that gets you your next 25 sales without begging anyone to buy.</p>
+      <a href="https://wa.me/2348159689061?text=I%27m%20ready%20to%20watch%20the%20free%20training" class="cta-btn" onclick="fbq('track', 'Lead');">Watch The Free Training</a>
+      <p class="cta-sub">...</p>
+    </div>
+  </section>
+
+  <!-- AGITATE -->
+  <section class="agitate">
+    <div class="wrap">
+      <p>You wake up. Post your story. Share your products. Maybe drop your price just to get someone's attention.</p>
+      <p>Then silence. No orders. No DMs. No sales.</p>
+      <p>Meanwhile you've seen people with worse products than yours selling out every week.</p>
+      <p class="punch">The truth: your problem was never your product. It's that nobody taught you how to attract the right customers and convert them consistently.</p>
+      <p>Not posting more. Not dropping your price further. Not begging people to buy. A real system. That's what's been missing.</p>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <section class="proof">
+<div class="proof-grid">
+  
+  <p><div class="proof-shot">
+    <img src="new/IMG1.PNG" alt="Result 1">
+  </div></p>
+
+  <p><div class="proof-shot">
+    <img src="new/IMG3.PNG" alt="Result 2">
+  </div></p>
+
+  <p><div class="proof-shot">
+    <video src="new/VID0.mp4"></video>
+  </div></p>
+
+</div>
+  </section>
+
+  <!-- OFFER STACK -->
+  <section class="offer">
+    <div class="wrap">
+      <h2 class="display">Action to Sales</h2>
+      <p class="sub-h2">A 7-day system built for Nigerian entrepreneurs, not generic theory</p>
+
+      <div class="stack-item">
+        <span class="stack-num">01</span>
+        <div class="stack-text">
+          <strong>7-day action program</strong>
+          <span>One implementation task per day. See movement in your business before the week is over.</span>
+        </div>
+      </div>
+      <div class="stack-item">
+        <span class="stack-num">02</span>
+        <div class="stack-text">
+          <strong>Offers that sell themselves</strong>
+          <span>Package your product so people feel like they'd be foolish to say no.</span>
+        </div>
+      </div>
+      <div class="stack-item">
+        <span class="stack-num">03</span>
+        <div class="stack-text">
+          <strong>Ad training (Meta, Google, TikTok)</strong>
+          <span>Run small-budget ads that actually bring buyers no big budget required.</span>
+        </div>
+      </div>
+      <div class="stack-item">
+        <span class="stack-num">04</span>
+        <div class="stack-text">
+          <strong>Scripts, templates & workbooks</strong>
+          <span>Done-for-you tools so you're never starting from a blank page.</span>
+        </div>
+      </div>
+      <div class="stack-item">
+        <span class="stack-num">05</span>
+        <div class="stack-text">
+          <strong>Private Telegram community</strong>
+          <span>Surround yourself with other Nigerian entrepreneurs building right now.</span>
+        </div>
+      </div>
+
+      <div class="price-block">
+        <div class="price-note">A system built with you in mind</div>
+  <a href="https://wa.me/2348159689061?text=I%27m%20ready%20to%20watch%20the%20free%20training" class="cta-btn" onclick="fbq('track', 'Lead');">Watch The Free Training</a>
+
+        <div class="guarantee">...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="wrap">
+      <h2 class="display">Before you go</h2>
+      <div class="faq-item">
+        <strong>Is this beginner-friendly?</strong>
+        <p>Yes. Built for business owners with zero marketing background no jargon, just steps.</p>
+      </div>
+      <div class="faq-item">
+        <strong>What if I don't have a big ad budget?</strong>
+        <p>The training is built around low-cost, high-impact marketing. You start with what you have.</p>
+      </div>
+      <div class="faq-item">
+        <strong>How long do I have access?</strong>
+        <p>Lifetime access to all materials, templates, and the community.</p>
+      </div>
+      <div class="faq-item">
+        <strong>How do I pay?</strong>
+        <p>Tap the button to watch the free training on WhatsApp first. Payment details are shared right after, so you know exactly what you're getting before you pay.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final" id="enroll">
+    <div class="wrap">
+      <h2 class="display">See exactly how it works</h2>
+      <p>Every day without a system is money left on the table. Tap below, watch the free training on WhatsApp, and decide for yourself.</p>
+
+      <a href="https://wa.me/2348159689061?text=I%27m%20ready%20to%20watch%20the%20free%20training" class="cta-btn" onclick="fbq('track', 'Lead');">Watch The Free Training</a>
+    </div>
+  </section>
+
+</body>
+</html>
